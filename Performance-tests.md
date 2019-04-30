@@ -5,6 +5,7 @@ This means that all data structures are not only encoded in big-endian but also 
 A number of this byte swap operations is significant and it requires to select the best algorithm that will perform this operation in a reasinable way. In file `tests/performance/byte_order.py` you can find the simple script for testing this.
 
 Here is a simple summary of performance tests:
+
 |                                         | 4 bytes      | 8 bytes       | 16 bytes     |
 |-----------------------------------------|--------------|---------------|--------------|
 | byteorder_list_chunks_bytes             | 2.74568 secs |  3.05940 secs | 3.79910 secs |
